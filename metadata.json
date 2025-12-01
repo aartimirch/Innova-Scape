@@ -1,0 +1,5 @@
+{
+  "name": "Innova - ScapeClean Manager",
+  "description": "A comprehensive cleaning management system for Scape dormitories. Manage room assignments, detect duplicates via AI, and track subcontractor schedules.",
+  "requestFramePermissions": []
+}
